@@ -3,6 +3,4 @@ A Python program that calculates how many hours of revision I should do each wee
 
 ## What I learned
 - Variables
-- If statements
-- Functions
 - User input
